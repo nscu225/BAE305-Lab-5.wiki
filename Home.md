@@ -49,6 +49,8 @@ if(sensorValue > 650) {
 sensorValue = map(sensorValue, 0, 1023, 0, 255);
 analogWrite(LED, sensorValue);
 
+# Test Procedures
+
 # Test Results DONE
 
 The results obtained for step 1 of this lab are shown in the table below.
