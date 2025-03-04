@@ -4,8 +4,8 @@ By: Kynady Thomas and Natalie Cupples
 
 March 4, 2025
 
-# Summary 
-The goal of this lab is to learn how to use Op Amps to construct basic amplifier and signal conditioning circuits and to observe the performance limitations of the devices. To achieve our goal, we built inverting amplifying circuits, low, moderate, and high gain circuits, a voltage follower, and integrating and differentiating circuits. Finally, we created a repository in github to store our lab report detailing our results. This report is stored in this repository as a wiki. 
+# Summary DONE
+The goal of this lab is to learn the basics of using microcontrollers using an Arduino. The Arduino IDE software was used to program, compile, and upload code to the Arduino. The code must be compiled with a compiler specific to the board being used. LEDs were controlled using pulse width modulation, via code that was uploaded to the Arduino IDE. This lab uses a photoresistor, which changes resistance depending on the light being sensed. In addition, the LED was also controlled via code and potentiometer.
 
 # Materials DONE
 *  A 300 &Omega resistor
