@@ -123,7 +123,6 @@ The results obtained for step 1 of this lab are shown in the table below.
 |Paper Towel Dome|71|
 |Coat|0|
 
-![](https://media-hosting.imagekit.io//ef0ad237614b4f78/Screen%20Shot%202025-02-24%20at%205.29.48%20PM.png?Expires=1835044411&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XjZ4SgL4O0BlYmDQKoz26lDCLC1Gg5hI8-6Y3~4NPozuZkvB5nc5IZKRCm8E7t-7ELvEUnC2rfqBFFLsroaOniu6ALe7qby3BkoopJcsmGwNZRB2GOoDZFG9WFOfWpyw6nk6Qzz8ozYS5F8Y~yjdwXfRz7bBW57Ha7Eu2TZWRvflJ0l9tmEJtue5t8FvlMI5xaWE5ckTIsPyf022xJUJ4nz01C9i-uEaLl8dLcz-x5qakfrbDJlzA753Lb5LhWCEyxySI-1w-ECjwnlcGj~Uxxph4PHytCVBw3twDCNUMN0q8liuh3vts8liv7XJMRKy-4dgAaLwesfPbcA2-B3eqA__)
 
 # Discussion
 We were able to determine that all resistors and capacitors fell within the tolerance, as shown in Table 1. When collecting the Vo vs. Vi data, we found that as Vi increases, Vo decreases, as shown in Table 2 and the scatterplot. Some points of interest from this data are when Vi=14 and 15 (and -14 and -15), the values are very similar, indicating that the voltage out has reached a maximum (and minimum). For part 1.c of this lab, the oscilloscope had the voltage gain at about -50 V. However, when we actually calculated this value, we got -40.244 V. Similarly, for #2, the oscilloscope showed a voltage gain of about -1000 V when we found it to be -1500 V. We also determined that op-amp circuits with higher resistance loads tend to have more accurate maximum output voltages. In addition to this, we learned that while usually negligible, LM741 op amps are not perfectly symmetrical and can vary by 1 or 2 volts. 
