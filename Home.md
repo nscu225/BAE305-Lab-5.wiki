@@ -49,7 +49,29 @@ if(sensorValue > 650) {
 sensorValue = map(sensorValue, 0, 1023, 0, 255);
 analogWrite(LED, sensorValue);
 
-# Test Procedures
+# Test Procedures DONE
+**_Part 1-Blinking an LED_**
+1. Assemble the RedBoard and the breadboard onto the sparkfun base.
+2. Connect the RedBoard to the computer and start the Arduino IDE on the computer.
+3. Select the board Arduino UNO and the correct COM port.
+4.Open the blink program and download it to the Arduino UNO.
+5. Connect a 330 ohm resistor and an LED in series to pin 3 in the RedBoard. Connect to ground.
+6. The LED flashed with a delay from the code. Decrease the delay until the LED stops blinking (the LED appears to be On all the time). This was approximately 15ms.
+
+_**Part 2-Controlling an LED with a potentiometer**_
+1. Open the Analog Read Serial program. Upload and run it on the Arduino.
+   a) Using the circuit from part 1, connect the potentiometer to power (5V and Ground) with the variable resistance pin connected to A0.
+   b) Verify that the program is operating properly using the serial monitor. Verify that the Baud Rate on the serial monitor is 9600bps. 
+   c) Include the code to control the LED and set the blinking time to the value read from the potentiometer. The potentiometer read 320. 
+
+**_Part 3-Controlling an LED with a photoresistor_**
+1. Use the program from part 2 and replace the potentiometer with a photoresistor in series with a 10 k resistor. Connect the 5V pin to the photoresistor, ground to the resistor, and A0 to the node between them. The analog input should be connected to the node between the photodetector and the resistor. 
+2. Use different objects to block the light on the photoresistor. The results were recorded in Table 2.
+3. Use and if else statement to turn on the LED only when the brightness sensed by the photoresistor is low. 
+
+**_Part 4-LED dimmer using PWM_**
+1. Use the circuit from part 2 with the potentiometer. Change the LED pin to one that is PWN capable.
+2. Read the voltage from the potentiometer (using the Arduino software) and map the voltage value, from 0 to 1023, to a value from 0 to 255. 
 
 # Test Results DONE
 
