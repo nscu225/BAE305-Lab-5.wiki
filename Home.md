@@ -60,8 +60,11 @@ analogWrite(LED, sensorValue);
 
 _**Part 2-Controlling an LED with a potentiometer**_
 1. Open the Analog Read Serial program. Upload and run it on the Arduino.
+ 
    a) Using the circuit from part 1, connect the potentiometer to power (5V and Ground) with the variable resistance pin connected to A0.
+
    b) Verify that the program is operating properly using the serial monitor. Verify that the Baud Rate on the serial monitor is 9600bps. 
+
    c) Include the code to control the LED and set the blinking time to the value read from the potentiometer. The potentiometer read 320. 
 
 **_Part 3-Controlling an LED with a photoresistor_**
