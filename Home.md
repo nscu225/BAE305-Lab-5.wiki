@@ -8,15 +8,15 @@ March 4, 2025
 The goal of this lab is to learn the basics of using microcontrollers using an Arduino. The Arduino IDE software was used to program, compile, and upload code to the Arduino. The code must be compiled with a compiler specific to the board being used. LEDs were controlled using pulse width modulation, via code that was uploaded to the Arduino IDE. This lab uses a photoresistor, which changes resistance depending on the light being sensed. In addition, the LED was also controlled via code and potentiometer.
 
 # Materials 
-*  A 300 &Omega resistor
+*  A 300 Ohm resistor
 *  A computer running Arduino IDE
 *  A SparkFun Inventor's Kit:
    - RedBoard
    - Photoresistor
    - An LED
-   - A 10 k&Omega potentiometer
+   - A 10 kiloohm potentiometer
    - A momentary button
-   - A 10 k&Omega resistor
+   - A 10 kiloohm resistor
 
 
 # Assembly Procedures
