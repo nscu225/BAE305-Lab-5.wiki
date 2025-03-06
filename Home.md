@@ -32,6 +32,7 @@ _**Part 2-Controlling an LED with a poteniometer**_
    a) Without taking apart the circuit in part 1, connect the potentiometer to power with the variable resistance pin (the middle pin) connected to A0. 
    b) Verify that the program is operating properly using the serial monitor (Tools>Serial Monitor). Verify that the Baud Rater is 9600bps. 
    c) Include the code to control the LED and set the blinking time to the value found in part b.
+![](![IMG_5786.jpg](<https://media-hosting.imagekit.io//ffaac69d753f469b/IMG_5786.jpg?Expires=1835836224&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=mAsy8mUy8DvWkbUlkZqCkns-B8UyLFdZIoIgHR20pbHgfwhBo7atHqh6YwqEBQJZWssyVy6UvkBQL-N3Qq8YPN-rHAcS27YRng7kP8Blqa5QH~mIUxRhYrpsEDtjjhBivrvZ2PK0ohRnNb8wTdDHxQq2XEIdwKjQZjoqVIJso78NtwSKhRL9MQER1eGT~7NjANoQwqw3z9prs~lcLeTqVUDjpxufwkqXN3H68lqO14u9qZJ6J1lpwCfnX~9rU9BCkrtryHO6qKfqqdMVtgLb5PBrnKqUK0OIb7V0PsJrOFe6jESjWGGBqL1DSDDvZ44oaXr5-SXJKgkhWXh5MUfC-w__>))
 
 **_Part 3-Controlling an LED with a photoresistor_**
 1. Replace the potentiometer with a photoresistor placed in series with a 10 kiloohm resistor. Use the program from part 2. Connect the photoresistor to the 5V pin, the resistor to ground, and A0 to the node between them. The analog input should be connected to the node between the photoresistor and the resistor.
@@ -48,6 +49,7 @@ if(sensorValue > 650) {
 4. Read the voltage from the potentiometer and map the voltage value. The following code was added: 
 sensorValue = map(sensorValue, 0, 1023, 0, 255);
 analogWrite(LED, sensorValue);
+![](https://media-hosting.imagekit.io//9eeed60092924028/IMG_5822.PNG?Expires=1835836242&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=AM5d1xqdaRJTqK~~egINkONAuEHWd3FYUOSEP4vP0wtnf~Fw6i~kuCE5oZTHtTBiUdqS1kaS9d~4XsYv-hjsHqC3k2y66TOIRJbzeLLSgNotcQCHydgSgEmeRvrYHUOsAgAOfgH7BWis5ky9SrxiB5OO9b1MPqzj~WHkLpW4x8Ml01rqTEWEtgKYqhndmhxzl2yrkGelwoEC73HPVJJnlGg1iiqGYzpi8Um4OnoVlk8QWcPva9INe3Gh3UWDOIwVMB8ua~pYQnCnOxbi2AfDOqzLUSw8t2Bb7wiMMEFXXHnwAa3j9lTM~LakFegfIqh-cWsJZRl3dLGOUrp7XmDHlA__)
 
 # Test Procedures DONE
 **_Part 1-Blinking an LED_**
