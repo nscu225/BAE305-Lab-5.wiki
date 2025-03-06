@@ -32,7 +32,7 @@ _**Part 2-Controlling an LED with a poteniometer**_
    a) Without taking apart the circuit in part 1, connect the potentiometer to power with the variable resistance pin (the middle pin) connected to A0. 
    b) Verify that the program is operating properly using the serial monitor (Tools>Serial Monitor). Verify that the Baud Rater is 9600bps. 
    c) Include the code to control the LED and set the blinking time to the value found in part b.
-![](![IMG_5786.jpg](<https://media-hosting.imagekit.io//ffaac69d753f469b/IMG_5786.jpg?Expires=1835836224&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=mAsy8mUy8DvWkbUlkZqCkns-B8UyLFdZIoIgHR20pbHgfwhBo7atHqh6YwqEBQJZWssyVy6UvkBQL-N3Qq8YPN-rHAcS27YRng7kP8Blqa5QH~mIUxRhYrpsEDtjjhBivrvZ2PK0ohRnNb8wTdDHxQq2XEIdwKjQZjoqVIJso78NtwSKhRL9MQER1eGT~7NjANoQwqw3z9prs~lcLeTqVUDjpxufwkqXN3H68lqO14u9qZJ6J1lpwCfnX~9rU9BCkrtryHO6qKfqqdMVtgLb5PBrnKqUK0OIb7V0PsJrOFe6jESjWGGBqL1DSDDvZ44oaXr5-SXJKgkhWXh5MUfC-w__>))
+![](https://media-hosting.imagekit.io//ffaac69d753f469b/IMG_5786.jpg?Expires=1835836224&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=mAsy8mUy8DvWkbUlkZqCkns-B8UyLFdZIoIgHR20pbHgfwhBo7atHqh6YwqEBQJZWssyVy6UvkBQL-N3Qq8YPN-rHAcS27YRng7kP8Blqa5QH~mIUxRhYrpsEDtjjhBivrvZ2PK0ohRnNb8wTdDHxQq2XEIdwKjQZjoqVIJso78NtwSKhRL9MQER1eGT~7NjANoQwqw3z9prs~lcLeTqVUDjpxufwkqXN3H68lqO14u9qZJ6J1lpwCfnX~9rU9BCkrtryHO6qKfqqdMVtgLb5PBrnKqUK0OIb7V0PsJrOFe6jESjWGGBqL1DSDDvZ44oaXr5-SXJKgkhWXh5MUfC-w__)
 
 **_Part 3-Controlling an LED with a photoresistor_**
 1. Replace the potentiometer with a photoresistor placed in series with a 10 kiloohm resistor. Use the program from part 2. Connect the photoresistor to the 5V pin, the resistor to ground, and A0 to the node between them. The analog input should be connected to the node between the photoresistor and the resistor.
